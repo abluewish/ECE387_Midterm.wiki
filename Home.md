@@ -13,6 +13,6 @@ In .h file, I defined four methods, they are, blink, func, base, light. Among th
 
 In my demo, I run the test example with blink. The times it blinks could represent the strength of muscle activity it detected. For the test example without blink, I used a variable called force in my program. This variable should be a input from the user but since I am not familiar with how user input works in Arduino IDE, this variable have to be changed manually. In the demo, I showed the difference between the cases I defined force=0.9 and force=1.2 (greater "force" is set, larger voltage is needed to turn led). Furthermore, I tested the case when the sensor was on my hand. The result in the middle part of my second demo shows that it works well with my hand, though a little delay exists.
 
-Since I only have a LED as an output. The potential improvement for this project might be using tones or more LED lights.
+Since I only have a LED as an output, the potential improvement for this project might be using tones or more LED lights.
 
 
